@@ -1,0 +1,39 @@
+# Android / Gradle
+.gradle/
+**/build/
+**/.gradle/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+secrets.properties
+google-services.json
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+service-account*.json
+
+# Rust
+target/
+**/target/
+
+# OS
+.DS_Store
+Thumbs.db
