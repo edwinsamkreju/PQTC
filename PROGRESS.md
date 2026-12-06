@@ -19,3 +19,13 @@ This file is append-only. Add a new dated section for each meaningful work sessi
 - Added project structure, upstream submodule metadata, build/setup notes, architecture and threat-model documents, licensing guidance, contribution/security policies, work checklist and this progress log.
 - The Telegram Android source is referenced by a pinned submodule rather than copied into PQTC history; this preserves upstream provenance and avoids duplicating the large source tree.
 - Build verification remains pending on a local Android development environment.
+
+
+## 2026-12-06 — GitHub commit and tree verification
+
+- Verified commit 0531a064c639ff8195f967a4d3f0ae6bcaef218a is the current main branch head.
+- Verified the recursive repository tree contains the documentation scaffold and a Git submodule entry (mode 160000) at upstream/telegram-android.
+- Verified the submodule entry points to the exact Telegram Android commit recorded above.
+- Verified .gitmodules declares the canonical TelegramMessenger/Telegram-Android URL.
+- The upstream source has not been copied into PQTC's own Git history; it will be fetched by Git when developers clone with --recurse-submodules.
+- This session did not run Android Studio, Gradle, the Android NDK, an emulator or a physical-device build. Baseline build remains unverified.
